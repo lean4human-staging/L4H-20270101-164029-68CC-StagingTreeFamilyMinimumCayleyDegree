@@ -22,10 +22,36 @@ The portal freezes the statement below and registers the exact [Lean target](../
 
 ## Source or original work
 
-    Rigobert Fokam Souop and Laurent Bitjoka. Degree deficiency, rigidity and a spectral obstruction for induced embeddings into abelian Cayley graphs. arXiv 2611.38617v1 (2026). Section 8, Problem 1, second sentence, the host degree of the family in Proposition 4.19. The finite rule comes from the subsequent correction note cited below.
+    Rigobert Fokam Souop and Laurent Bitjoka. Degree deficiency, rigidity and a spectral obstruction for induced embeddings into abelian Cayley graphs. arXiv 2611.38617v1 (2026). Section 8, Problem 1, second sentence, the host degree of the family in Proposition 4.19. The finite rule comes from the subsequent correction note at https://github.com/lean4human/problems-problems/issues/32#issuecomment-8285720092
 
 ## Definitions and assumptions
 
     Let $T$ be any finite nonempty simple tree of maximum degree at most three. For each vertex $x$ attach $3-\deg_T(x)$ separate copies of a complete graph on four vertices with one edge subdivided once. Join the subdivision vertex of each copy to $x$ by a single edge. Keep all tree edges and add no other edges. The resulting graph is $G_T$.
     
     A host uses a finite abelian group $\Gamma$, an inverse-closed subset $S\subseteq\Gamma\setminus\{0\}$, and an injection $f:V\to\Gamma$ such that distinct vertices $u,v$ are adjacent exactly when $f(u)-f(v)\in S$. Its degree is $|S|$. All finite group orders are allowed.
+
+## Source attribution
+
+Authors: Rigobert Fokam Souop, Laurent Bitjoka
+
+Location: Section 8, Problem 1, second sentence, the host degree of the family in Proposition 4.19.
+
+Fokam Souop and Bitjoka posed the question and supplied the family and a degree lower bound. Their proof of Theorem 4.5 uses integer lattice tests. The later correction note on the Lean4Human maintenance issue gives the colouring rule and both inequalities. No priority is claimed.
+
+Previous manuscript commit: `72bd31510bdde9fd9bdb38707e7ab640a81ccf84`
+
+## 中文题面
+
+对下述每个图 $G_T$ 求最小宿主度数。设其顶点集为 $V$，在 $\mathbb{Z}^V$ 中用坐标单位向量定义 $D(u,v)=e_u-e_v$。以 $V\times V$ 为色表给有向边着色。每条边按两个方向列出，允许两个方向同色。令 $L$ 为所有同色有向边的 $D(a,b)-D(x,y)$ 生成的加法子群。
+
+只保留使下列向量全部落在 $L$ 之外的着色。
+
+1. 所有不同顶点的 $D(a,b)$。
+2. 对任意两个不同且不相邻的顶点组成的有序对及任意有向边 $(x,y)$，取 $D(a,b)-D(x,y)$。
+3. 对任意两条不同色的有向边，取 $D(a,b)-D(x,y)$。
+
+把保留下来的每个着色实际用到的颜色数收集成集合。证明该集合非空，存在度数恰为其最小元的有限阿贝尔凯莱宿主，且所有这类宿主的度数都至少为该值。此规则只需有限枚举及整数子群成员检验，后者可用史密斯标准形完成。
+
+## 中文来源说明
+
+Rigobert Fokam Souop 和 Laurent Bitjoka 关于阿贝尔凯莱图诱导嵌入的论文，arXiv 2611.38617v1，2026 年。第八节问题一第二句，命题四点十九中整族图的宿主度数。有限判据见后续勘误说明 https://github.com/lean4human/problems-problems/issues/32#issuecomment-8285720092
