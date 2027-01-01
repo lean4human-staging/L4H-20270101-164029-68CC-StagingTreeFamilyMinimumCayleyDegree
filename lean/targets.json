@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "5577cd5098a5f15bbad924ffebfd60564d3ac4df333b245002d97da8c548bbbd",
       "source": {
-        "revision": "72bd31510bdde9fd9bdb38707e7ab640a81ccf84",
+        "revision": "5f09bcd35b778ef1aace97c2a07816df1badc7fa",
         "path": "README.md",
-        "sha256": "8a30f42d6be5a3d51f99d5997dfe890a5905176f3f2ac1f2283f5d7ba74b35de",
+        "sha256": "8061841292147a558fc6861d2d82bb2dc424c520c8699b7e899f037c93345864",
         "authors": [
           "Rigobert Fokam Souop",
           "Laurent Bitjoka"
